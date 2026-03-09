@@ -1,0 +1,47 @@
+.card-row {
+    min-height: 30vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+
+.card-row {
+    /* cards stack as screen gets smaller */
+    flex-wrap: wrap;
+
+    gap: 30px;
+    padding-top: 10%;
+}
+
+.card {
+    width: 25%;
+}
+
+.bottom-half {
+    text-align: center;
+
+}
+
+.why-row {
+    min-height: 25vh;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: flex-start;
+    flex-wrap: wrap;
+    gap: 30px;
+    padding-top: 20px;
+}
+
+.box {
+    width: 20%;
+    text-align: center;
+}
+
+.image {
+    background-image: url("images/image1.png");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    border-bottom-left-radius: 50% 100px;
+    border-bottom-right-radius: 50% 100px;
+}
